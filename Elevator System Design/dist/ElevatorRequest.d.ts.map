@@ -1,0 +1,1 @@
+{"version":3,"file":"ElevatorRequest.d.ts","sourceRoot":"","sources":["../ElevatorRequest.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,MAAM,iBAAiB,CAAA;AAE3C,qBAAa,eAAe;IACxB,YAAY,EAAE,MAAM,CAAA;IACpB,eAAe,EAAE,MAAM,CAAA;IACvB,SAAS,EAAG,SAAS,CAAA;gBAET,YAAY,EAAC,MAAM,EAAE,gBAAgB,EAAC,MAAM;CAK3D"}
